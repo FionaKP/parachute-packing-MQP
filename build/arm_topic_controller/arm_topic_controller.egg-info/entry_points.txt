@@ -1,0 +1,3 @@
+[console_scripts]
+arm_pose_controller = arm_topic_controller.nodes.arm_pose_controller:main
+

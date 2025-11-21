@@ -1,0 +1,17 @@
+[0.373s] Invoking command in '/home/ubuntu/ros2_ws/build/esp32_controller': PYTHONPATH=/home/ubuntu/ros2_ws/build/esp32_controller/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ubuntu/ros2_ws/install/esp32_controller/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/ubuntu/ros2_ws/build/esp32_controller/build --no-deps symlink_data
+[0.524s] running develop
+[0.610s] running egg_info
+[0.610s] writing esp32_controller.egg-info/PKG-INFO
+[0.611s] writing dependency_links to esp32_controller.egg-info/dependency_links.txt
+[0.611s] writing entry points to esp32_controller.egg-info/entry_points.txt
+[0.611s] writing requirements to esp32_controller.egg-info/requires.txt
+[0.611s] writing top-level names to esp32_controller.egg-info/top_level.txt
+[0.612s] reading manifest file 'esp32_controller.egg-info/SOURCES.txt'
+[0.612s] writing manifest file 'esp32_controller.egg-info/SOURCES.txt'
+[0.613s] running build_ext
+[0.613s] Creating /home/ubuntu/ros2_ws/install/esp32_controller/lib/python3.10/site-packages/esp32-controller.egg-link (link to .)
+[0.614s] Installing esp32_node script to /home/ubuntu/ros2_ws/install/esp32_controller/lib/esp32_controller
+[0.614s] 
+[0.614s] Installed /home/ubuntu/ros2_ws/build/esp32_controller
+[0.614s] running symlink_data
+[0.630s] Invoked command in '/home/ubuntu/ros2_ws/build/esp32_controller' returned '0': PYTHONPATH=/home/ubuntu/ros2_ws/build/esp32_controller/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ubuntu/ros2_ws/install/esp32_controller/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/ubuntu/ros2_ws/build/esp32_controller/build --no-deps symlink_data

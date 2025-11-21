@@ -1,0 +1,76 @@
+[0.008s] Invoking command in '/home/ubuntu/ros2_ws/build/interbotix_xs_driver': AMENT_PREFIX_PATH=/home/ubuntu/ros2_ws/install/dynamixel_workbench_toolbox:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/ubuntu/ros2_ws/install/dynamixel_workbench_toolbox:/opt/ros/humble LD_LIBRARY_PATH=/home/ubuntu/ros2_ws/install/dynamixel_workbench_toolbox/lib:${LD_LIBRARY_PATH} /usr/bin/cmake /home/ubuntu/ros2_ws/src/interbotix_ros_core/interbotix_ros_xseries/interbotix_xs_driver -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/ubuntu/ros2_ws/install/interbotix_xs_driver
+[0.069s] -- The CXX compiler identification is GNU 11.4.0
+[0.076s] -- Detecting CXX compiler ABI info
+[0.154s] -- Detecting CXX compiler ABI info - done
+[0.162s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.162s] -- Detecting CXX compile features
+[0.163s] -- Detecting CXX compile features - done
+[0.164s] -- Found dynamixel_workbench_toolbox: 2.2.2 (/home/ubuntu/ros2_ws/install/dynamixel_workbench_toolbox/share/dynamixel_workbench_toolbox/cmake)
+[0.320s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[0.388s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.463s] -- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.468s] -- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.477s] -- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.490s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.506s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.551s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[0.553s] -- Found rmw_fastrtps_cpp: 6.2.9 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[0.629s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  
+[0.651s] -- Found FastRTPS: /opt/ros/humble/include  
+[0.684s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.699s] -- Looking for C++ include pthread.h
+[0.777s] -- Looking for C++ include pthread.h - found
+[0.778s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[0.858s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[0.859s] -- Found Threads: TRUE  
+[0.918s] -- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[0.998s] -- Added test 'copyright' to check source files copyright and LICENSE
+[1.000s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[1.000s] -- Configured cppcheck include dirs: /home/ubuntu/ros2_ws/src/interbotix_ros_core/interbotix_ros_xseries/interbotix_xs_driver/include;$<BUILD_INTERFACE:/home/ubuntu/ros2_ws/src/interbotix_ros_core/interbotix_ros_xseries/interbotix_xs_driver/include>
+[1.000s] -- Configured cppcheck exclude dirs and/or files: 
+[1.002s] -- Added test 'cpplint' to check C / C++ code against the Google style
+[1.002s] -- Configured cpplint exclude dirs and/or files: 
+[1.002s] -- Added test 'lint_cmake' to check CMake code style
+[1.004s] -- Added test 'uncrustify' to check C / C++ code style
+[1.004s] -- Configured uncrustify additional arguments: 
+[1.004s] -- Added test 'xmllint' to check XML markup files
+[1.007s] -- Configuring done
+[1.026s] -- Generating done
+[1.029s] -- Build files have been written to: /home/ubuntu/ros2_ws/build/interbotix_xs_driver
+[1.037s] Invoked command in '/home/ubuntu/ros2_ws/build/interbotix_xs_driver' returned '0': AMENT_PREFIX_PATH=/home/ubuntu/ros2_ws/install/dynamixel_workbench_toolbox:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/ubuntu/ros2_ws/install/dynamixel_workbench_toolbox:/opt/ros/humble LD_LIBRARY_PATH=/home/ubuntu/ros2_ws/install/dynamixel_workbench_toolbox/lib:${LD_LIBRARY_PATH} /usr/bin/cmake /home/ubuntu/ros2_ws/src/interbotix_ros_core/interbotix_ros_xseries/interbotix_xs_driver -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/ubuntu/ros2_ws/install/interbotix_xs_driver
+[1.038s] Invoking command in '/home/ubuntu/ros2_ws/build/interbotix_xs_driver': AMENT_PREFIX_PATH=/home/ubuntu/ros2_ws/install/dynamixel_workbench_toolbox:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/ubuntu/ros2_ws/install/dynamixel_workbench_toolbox:/opt/ros/humble LD_LIBRARY_PATH=/home/ubuntu/ros2_ws/install/dynamixel_workbench_toolbox/lib:${LD_LIBRARY_PATH} /usr/bin/cmake --build /home/ubuntu/ros2_ws/build/interbotix_xs_driver -- -j12 -l12
+[1.084s] [ 66%] [32mBuilding CXX object CMakeFiles/interbotix_xs_driver.dir/src/xs_driver.cpp.o[0m
+[1.084s] [ 66%] [32mBuilding CXX object CMakeFiles/interbotix_xs_driver.dir/src/xs_logging.cpp.o[0m
+[3.599s] [100%] [32m[1mLinking CXX shared library libinterbotix_xs_driver.so[0m
+[3.767s] [100%] Built target interbotix_xs_driver
+[3.776s] Invoked command in '/home/ubuntu/ros2_ws/build/interbotix_xs_driver' returned '0': AMENT_PREFIX_PATH=/home/ubuntu/ros2_ws/install/dynamixel_workbench_toolbox:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/ubuntu/ros2_ws/install/dynamixel_workbench_toolbox:/opt/ros/humble LD_LIBRARY_PATH=/home/ubuntu/ros2_ws/install/dynamixel_workbench_toolbox/lib:${LD_LIBRARY_PATH} /usr/bin/cmake --build /home/ubuntu/ros2_ws/build/interbotix_xs_driver -- -j12 -l12
+[3.778s] Invoking command in '/home/ubuntu/ros2_ws/build/interbotix_xs_driver': AMENT_PREFIX_PATH=/home/ubuntu/ros2_ws/install/dynamixel_workbench_toolbox:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/ubuntu/ros2_ws/install/dynamixel_workbench_toolbox:/opt/ros/humble LD_LIBRARY_PATH=/home/ubuntu/ros2_ws/install/dynamixel_workbench_toolbox/lib:${LD_LIBRARY_PATH} /usr/bin/cmake --install /home/ubuntu/ros2_ws/build/interbotix_xs_driver
+[3.784s] -- Install configuration: ""
+[3.784s] -- Execute custom install script
+[3.784s] -- Symlinking: /home/ubuntu/ros2_ws/install/interbotix_xs_driver/include/interbotix_xs_driver/version.hpp
+[3.792s] -- Symlinking: /home/ubuntu/ros2_ws/install/interbotix_xs_driver/include/interbotix_xs_driver/xs_common.hpp
+[3.802s] -- Symlinking: /home/ubuntu/ros2_ws/install/interbotix_xs_driver/include/interbotix_xs_driver/xs_driver.hpp
+[3.808s] -- Symlinking: /home/ubuntu/ros2_ws/install/interbotix_xs_driver/include/interbotix_xs_driver/xs_logging.hpp
+[3.815s] -- Symlinking: /home/ubuntu/ros2_ws/install/interbotix_xs_driver/share/interbotix_xs_driver/package.xml
+[3.823s] -- Symlinking: /home/ubuntu/ros2_ws/install/interbotix_xs_driver/share/ament_index/resource_index/package_run_dependencies/interbotix_xs_driver
+[3.830s] -- Symlinking: /home/ubuntu/ros2_ws/install/interbotix_xs_driver/share/ament_index/resource_index/parent_prefix_path/interbotix_xs_driver
+[3.840s] -- Symlinking: /home/ubuntu/ros2_ws/install/interbotix_xs_driver/share/interbotix_xs_driver/environment/ament_prefix_path.sh
+[3.846s] -- Symlinking: /home/ubuntu/ros2_ws/install/interbotix_xs_driver/share/interbotix_xs_driver/environment/ament_prefix_path.dsv
+[3.853s] -- Symlinking: /home/ubuntu/ros2_ws/install/interbotix_xs_driver/share/interbotix_xs_driver/environment/path.sh
+[3.860s] -- Symlinking: /home/ubuntu/ros2_ws/install/interbotix_xs_driver/share/interbotix_xs_driver/environment/path.dsv
+[3.868s] -- Symlinking: /home/ubuntu/ros2_ws/install/interbotix_xs_driver/share/interbotix_xs_driver/local_setup.bash
+[3.876s] -- Symlinking: /home/ubuntu/ros2_ws/install/interbotix_xs_driver/share/interbotix_xs_driver/local_setup.sh
+[3.884s] -- Symlinking: /home/ubuntu/ros2_ws/install/interbotix_xs_driver/share/interbotix_xs_driver/local_setup.zsh
+[3.891s] -- Symlinking: /home/ubuntu/ros2_ws/install/interbotix_xs_driver/share/interbotix_xs_driver/local_setup.dsv
+[3.899s] -- Symlinking: /home/ubuntu/ros2_ws/install/interbotix_xs_driver/share/interbotix_xs_driver/package.dsv
+[3.906s] -- Symlinking: /home/ubuntu/ros2_ws/install/interbotix_xs_driver/share/ament_index/resource_index/packages/interbotix_xs_driver
+[3.914s] -- Symlinking: /home/ubuntu/ros2_ws/install/interbotix_xs_driver/share/interbotix_xs_driver/cmake/ament_cmake_export_dependencies-extras.cmake
+[3.921s] -- Symlinking: /home/ubuntu/ros2_ws/install/interbotix_xs_driver/share/interbotix_xs_driver/cmake/ament_cmake_export_targets-extras.cmake
+[3.929s] -- Symlinking: /home/ubuntu/ros2_ws/install/interbotix_xs_driver/share/interbotix_xs_driver/cmake/interbotix_xs_driverConfig.cmake
+[3.936s] -- Symlinking: /home/ubuntu/ros2_ws/install/interbotix_xs_driver/share/interbotix_xs_driver/cmake/interbotix_xs_driverConfig-version.cmake
+[3.943s] -- Up-to-date symlink: /home/ubuntu/ros2_ws/install/interbotix_xs_driver/share/interbotix_xs_driver/package.xml
+[3.943s] -- Installing: /home/ubuntu/ros2_ws/install/interbotix_xs_driver/lib/libinterbotix_xs_driver.so
+[3.945s] -- Set runtime path of "/home/ubuntu/ros2_ws/install/interbotix_xs_driver/lib/libinterbotix_xs_driver.so" to ""
+[3.946s] -- Installing: /home/ubuntu/ros2_ws/install/interbotix_xs_driver/share/interbotix_xs_driver/cmake/export_interbotix_xs_driverExport.cmake
+[3.946s] -- Installing: /home/ubuntu/ros2_ws/install/interbotix_xs_driver/share/interbotix_xs_driver/cmake/export_interbotix_xs_driverExport-noconfig.cmake
+[3.948s] Invoked command in '/home/ubuntu/ros2_ws/build/interbotix_xs_driver' returned '0': AMENT_PREFIX_PATH=/home/ubuntu/ros2_ws/install/dynamixel_workbench_toolbox:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/ubuntu/ros2_ws/install/dynamixel_workbench_toolbox:/opt/ros/humble LD_LIBRARY_PATH=/home/ubuntu/ros2_ws/install/dynamixel_workbench_toolbox/lib:${LD_LIBRARY_PATH} /usr/bin/cmake --install /home/ubuntu/ros2_ws/build/interbotix_xs_driver

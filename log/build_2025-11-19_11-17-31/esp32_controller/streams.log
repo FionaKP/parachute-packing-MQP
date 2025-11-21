@@ -1,0 +1,36 @@
+[0.377s] Invoking command in '/home/ubuntu/ros2_ws/build/esp32_controller': PYTHONPATH=/home/ubuntu/ros2_ws/build/esp32_controller/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ubuntu/ros2_ws/install/esp32_controller/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --uninstall --editable --build-directory /home/ubuntu/ros2_ws/build/esp32_controller/build
+[0.525s] running develop
+[0.612s] Removing /home/ubuntu/ros2_ws/install/esp32_controller/lib/python3.10/site-packages/esp32-controller.egg-link (link to .)
+[0.628s] Invoked command in '/home/ubuntu/ros2_ws/build/esp32_controller' returned '0': PYTHONPATH=/home/ubuntu/ros2_ws/build/esp32_controller/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ubuntu/ros2_ws/install/esp32_controller/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --uninstall --editable --build-directory /home/ubuntu/ros2_ws/build/esp32_controller/build
+[0.630s] Invoking command in '/home/ubuntu/ros2_ws/src/esp32_controller': PYTHONPATH=/home/ubuntu/ros2_ws/build/esp32_controller/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ubuntu/ros2_ws/install/esp32_controller/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/esp32_controller build --build-base /home/ubuntu/ros2_ws/build/esp32_controller/build install --record /home/ubuntu/ros2_ws/build/esp32_controller/install.log --single-version-externally-managed install_data --force
+[0.766s] running egg_info
+[0.767s] writing ../../build/esp32_controller/esp32_controller.egg-info/PKG-INFO
+[0.767s] writing dependency_links to ../../build/esp32_controller/esp32_controller.egg-info/dependency_links.txt
+[0.767s] writing entry points to ../../build/esp32_controller/esp32_controller.egg-info/entry_points.txt
+[0.767s] writing requirements to ../../build/esp32_controller/esp32_controller.egg-info/requires.txt
+[0.767s] writing top-level names to ../../build/esp32_controller/esp32_controller.egg-info/top_level.txt
+[0.768s] reading manifest file '../../build/esp32_controller/esp32_controller.egg-info/SOURCES.txt'
+[0.769s] writing manifest file '../../build/esp32_controller/esp32_controller.egg-info/SOURCES.txt'
+[0.769s] running build
+[0.769s] running build_py
+[0.769s] copying esp32_controller/arm_esp32_coordinator.py -> /home/ubuntu/ros2_ws/build/esp32_controller/build/lib/esp32_controller
+[0.770s] copying esp32_controller/esp32_node.py -> /home/ubuntu/ros2_ws/build/esp32_controller/build/lib/esp32_controller
+[0.770s] running install
+[0.770s] running install_lib
+[0.770s] creating /home/ubuntu/ros2_ws/install/esp32_controller/lib/python3.10/site-packages/esp32_controller
+[0.770s] copying /home/ubuntu/ros2_ws/build/esp32_controller/build/lib/esp32_controller/__init__.py -> /home/ubuntu/ros2_ws/install/esp32_controller/lib/python3.10/site-packages/esp32_controller
+[0.770s] copying /home/ubuntu/ros2_ws/build/esp32_controller/build/lib/esp32_controller/arm_esp32_coordinator.py -> /home/ubuntu/ros2_ws/install/esp32_controller/lib/python3.10/site-packages/esp32_controller
+[0.770s] copying /home/ubuntu/ros2_ws/build/esp32_controller/build/lib/esp32_controller/esp32_node.py -> /home/ubuntu/ros2_ws/install/esp32_controller/lib/python3.10/site-packages/esp32_controller
+[0.770s] byte-compiling /home/ubuntu/ros2_ws/install/esp32_controller/lib/python3.10/site-packages/esp32_controller/__init__.py to __init__.cpython-310.pyc
+[0.770s] byte-compiling /home/ubuntu/ros2_ws/install/esp32_controller/lib/python3.10/site-packages/esp32_controller/arm_esp32_coordinator.py to arm_esp32_coordinator.cpython-310.pyc
+[0.771s] byte-compiling /home/ubuntu/ros2_ws/install/esp32_controller/lib/python3.10/site-packages/esp32_controller/esp32_node.py to esp32_node.cpython-310.pyc
+[0.771s] running install_data
+[0.771s] copying resource/esp32_controller -> /home/ubuntu/ros2_ws/install/esp32_controller/share/ament_index/resource_index/packages
+[0.771s] copying package.xml -> /home/ubuntu/ros2_ws/install/esp32_controller/share/esp32_controller
+[0.771s] running install_egg_info
+[0.773s] Copying ../../build/esp32_controller/esp32_controller.egg-info to /home/ubuntu/ros2_ws/install/esp32_controller/lib/python3.10/site-packages/esp32_controller-0.0.0-py3.10.egg-info
+[0.773s] running install_scripts
+[0.785s] Installing arm_esp32_coordinator script to /home/ubuntu/ros2_ws/install/esp32_controller/lib/esp32_controller
+[0.785s] Installing esp32_node script to /home/ubuntu/ros2_ws/install/esp32_controller/lib/esp32_controller
+[0.786s] writing list of installed files to '/home/ubuntu/ros2_ws/build/esp32_controller/install.log'
+[0.800s] Invoked command in '/home/ubuntu/ros2_ws/src/esp32_controller' returned '0': PYTHONPATH=/home/ubuntu/ros2_ws/build/esp32_controller/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ubuntu/ros2_ws/install/esp32_controller/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/esp32_controller build --build-base /home/ubuntu/ros2_ws/build/esp32_controller/build install --record /home/ubuntu/ros2_ws/build/esp32_controller/install.log --single-version-externally-managed install_data --force

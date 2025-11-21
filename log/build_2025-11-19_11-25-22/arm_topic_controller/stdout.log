@@ -1,0 +1,42 @@
+running egg_info
+creating ../../build/arm_topic_controller/arm_topic_controller.egg-info
+writing ../../build/arm_topic_controller/arm_topic_controller.egg-info/PKG-INFO
+writing dependency_links to ../../build/arm_topic_controller/arm_topic_controller.egg-info/dependency_links.txt
+writing entry points to ../../build/arm_topic_controller/arm_topic_controller.egg-info/entry_points.txt
+writing requirements to ../../build/arm_topic_controller/arm_topic_controller.egg-info/requires.txt
+writing top-level names to ../../build/arm_topic_controller/arm_topic_controller.egg-info/top_level.txt
+writing manifest file '../../build/arm_topic_controller/arm_topic_controller.egg-info/SOURCES.txt'
+reading manifest file '../../build/arm_topic_controller/arm_topic_controller.egg-info/SOURCES.txt'
+writing manifest file '../../build/arm_topic_controller/arm_topic_controller.egg-info/SOURCES.txt'
+running build
+running build_py
+creating /home/ubuntu/ros2_ws/build/arm_topic_controller/build
+creating /home/ubuntu/ros2_ws/build/arm_topic_controller/build/lib
+creating /home/ubuntu/ros2_ws/build/arm_topic_controller/build/lib/arm_topic_controller
+copying arm_topic_controller/__init__.py -> /home/ubuntu/ros2_ws/build/arm_topic_controller/build/lib/arm_topic_controller
+creating /home/ubuntu/ros2_ws/build/arm_topic_controller/build/lib/arm_topic_controller/nodes
+copying arm_topic_controller/nodes/__init__.py -> /home/ubuntu/ros2_ws/build/arm_topic_controller/build/lib/arm_topic_controller/nodes
+copying arm_topic_controller/nodes/arm_pose_controller.py -> /home/ubuntu/ros2_ws/build/arm_topic_controller/build/lib/arm_topic_controller/nodes
+running install
+running install_lib
+creating /home/ubuntu/ros2_ws/install/arm_topic_controller/lib/python3.10/site-packages/arm_topic_controller
+creating /home/ubuntu/ros2_ws/install/arm_topic_controller/lib/python3.10/site-packages/arm_topic_controller/nodes
+copying /home/ubuntu/ros2_ws/build/arm_topic_controller/build/lib/arm_topic_controller/nodes/__init__.py -> /home/ubuntu/ros2_ws/install/arm_topic_controller/lib/python3.10/site-packages/arm_topic_controller/nodes
+copying /home/ubuntu/ros2_ws/build/arm_topic_controller/build/lib/arm_topic_controller/nodes/arm_pose_controller.py -> /home/ubuntu/ros2_ws/install/arm_topic_controller/lib/python3.10/site-packages/arm_topic_controller/nodes
+copying /home/ubuntu/ros2_ws/build/arm_topic_controller/build/lib/arm_topic_controller/__init__.py -> /home/ubuntu/ros2_ws/install/arm_topic_controller/lib/python3.10/site-packages/arm_topic_controller
+byte-compiling /home/ubuntu/ros2_ws/install/arm_topic_controller/lib/python3.10/site-packages/arm_topic_controller/nodes/__init__.py to __init__.cpython-310.pyc
+byte-compiling /home/ubuntu/ros2_ws/install/arm_topic_controller/lib/python3.10/site-packages/arm_topic_controller/nodes/arm_pose_controller.py to arm_pose_controller.cpython-310.pyc
+byte-compiling /home/ubuntu/ros2_ws/install/arm_topic_controller/lib/python3.10/site-packages/arm_topic_controller/__init__.py to __init__.cpython-310.pyc
+running install_data
+creating /home/ubuntu/ros2_ws/install/arm_topic_controller/share/ament_index
+creating /home/ubuntu/ros2_ws/install/arm_topic_controller/share/ament_index/resource_index
+creating /home/ubuntu/ros2_ws/install/arm_topic_controller/share/ament_index/resource_index/packages
+copying resource/arm_topic_controller -> /home/ubuntu/ros2_ws/install/arm_topic_controller/share/ament_index/resource_index/packages
+copying package.xml -> /home/ubuntu/ros2_ws/install/arm_topic_controller/share/arm_topic_controller
+creating /home/ubuntu/ros2_ws/install/arm_topic_controller/share/arm_topic_controller/launch
+copying launch/arm_pose_controller.launch.py -> /home/ubuntu/ros2_ws/install/arm_topic_controller/share/arm_topic_controller/launch
+running install_egg_info
+Copying ../../build/arm_topic_controller/arm_topic_controller.egg-info to /home/ubuntu/ros2_ws/install/arm_topic_controller/lib/python3.10/site-packages/arm_topic_controller-0.1.0-py3.10.egg-info
+running install_scripts
+Installing arm_pose_controller script to /home/ubuntu/ros2_ws/install/arm_topic_controller/lib/arm_topic_controller
+writing list of installed files to '/home/ubuntu/ros2_ws/build/arm_topic_controller/install.log'

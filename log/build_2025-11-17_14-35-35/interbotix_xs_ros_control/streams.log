@@ -1,0 +1,103 @@
+[0.007s] Invoking command in '/home/ubuntu/ros2_ws/build/interbotix_xs_ros_control': AMENT_PREFIX_PATH=/home/ubuntu/ros2_ws/install/interbotix_xs_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/ubuntu/ros2_ws/install/interbotix_xs_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/ubuntu/ros2_ws/install/interbotix_xs_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/ubuntu/ros2_ws/install/interbotix_xs_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake /home/ubuntu/ros2_ws/src/interbotix_ros_toolboxes/interbotix_xs_toolbox/interbotix_xs_ros_control -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/ubuntu/ros2_ws/install/interbotix_xs_ros_control
+[0.055s] -- The C compiler identification is GNU 11.4.0
+[0.104s] -- The CXX compiler identification is GNU 11.4.0
+[0.109s] -- Detecting C compiler ABI info
+[0.159s] -- Detecting C compiler ABI info - done
+[0.164s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.165s] -- Detecting C compile features
+[0.165s] -- Detecting C compile features - done
+[0.167s] -- Detecting CXX compiler ABI info
+[0.229s] -- Detecting CXX compiler ABI info - done
+[0.234s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.234s] -- Detecting CXX compile features
+[0.235s] -- Detecting CXX compile features - done
+[0.236s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.344s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[0.386s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.410s] -- Found hardware_interface: 2.52.0 (/opt/ros/humble/share/hardware_interface/cmake)
+[0.438s] -- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.441s] -- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.446s] -- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.453s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.462s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.580s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[0.581s] -- Found rmw_fastrtps_cpp: 6.2.9 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[0.596s] -- Found TinyXML2 via Config file: TinyXML2_DIR-NOTFOUND
+[0.636s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  
+[0.639s] -- Found TinyXML2 via Config file: TinyXML2_DIR-NOTFOUND
+[0.652s] -- Found FastRTPS: /opt/ros/humble/include  
+[0.655s] -- Found TinyXML2 via Config file: TinyXML2_DIR-NOTFOUND
+[0.662s] -- Found TinyXML2 via Config file: TinyXML2_DIR-NOTFOUND
+[0.670s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.675s] -- Looking for pthread.h
+[0.736s] -- Looking for pthread.h - found
+[0.736s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[0.798s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[0.799s] -- Found Threads: TRUE  
+[0.829s] -- Found interbotix_xs_msgs: 0.0.0 (/home/ubuntu/ros2_ws/install/interbotix_xs_msgs/share/interbotix_xs_msgs/cmake)
+[0.840s] -- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[0.899s] -- Found ros2_control_test_assets: 2.52.0 (/opt/ros/humble/share/ros2_control_test_assets/cmake)
+[0.901s] -- Found gmock sources under '/opt/ros/humble/src/gmock_vendor': C++ tests using 'Google Mock' will be built
+[0.907s] -- Found ament_cmake_gtest: 1.3.12 (/opt/ros/humble/share/ament_cmake_gtest/cmake)
+[0.908s] -- Found gtest sources under '/opt/ros/humble/src/gtest_vendor': C++ tests using 'Google Test' will be built
+[0.916s] -- Added test 'copyright' to check source files copyright and LICENSE
+[0.917s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[0.917s] -- Configured cppcheck include dirs: $<BUILD_INTERFACE:/home/ubuntu/ros2_ws/src/interbotix_ros_toolboxes/interbotix_xs_toolbox/interbotix_xs_ros_control/include>;/home/ubuntu/ros2_ws/src/interbotix_ros_toolboxes/interbotix_xs_toolbox/interbotix_xs_ros_control/include
+[0.917s] -- Configured cppcheck exclude dirs and/or files: 
+[0.918s] -- Added test 'cpplint' to check C / C++ code against the Google style
+[0.918s] -- Configured cpplint exclude dirs and/or files: 
+[0.918s] -- Added test 'lint_cmake' to check CMake code style
+[0.919s] -- Added test 'uncrustify' to check C / C++ code style
+[0.919s] -- Configured uncrustify additional arguments: 
+[0.920s] -- Added test 'xmllint' to check XML markup files
+[0.923s] -- Configuring done
+[0.944s] -- Generating done
+[0.952s] -- Build files have been written to: /home/ubuntu/ros2_ws/build/interbotix_xs_ros_control
+[0.962s] Invoked command in '/home/ubuntu/ros2_ws/build/interbotix_xs_ros_control' returned '0': AMENT_PREFIX_PATH=/home/ubuntu/ros2_ws/install/interbotix_xs_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/ubuntu/ros2_ws/install/interbotix_xs_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/ubuntu/ros2_ws/install/interbotix_xs_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/ubuntu/ros2_ws/install/interbotix_xs_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake /home/ubuntu/ros2_ws/src/interbotix_ros_toolboxes/interbotix_xs_toolbox/interbotix_xs_ros_control -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/ubuntu/ros2_ws/install/interbotix_xs_ros_control
+[0.963s] Invoking command in '/home/ubuntu/ros2_ws/build/interbotix_xs_ros_control': AMENT_PREFIX_PATH=/home/ubuntu/ros2_ws/install/interbotix_xs_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/ubuntu/ros2_ws/install/interbotix_xs_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/ubuntu/ros2_ws/install/interbotix_xs_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/ubuntu/ros2_ws/install/interbotix_xs_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/ubuntu/ros2_ws/build/interbotix_xs_ros_control -- -j12 -l12
+[1.011s] [ 11%] [32mBuilding CXX object CMakeFiles/interbotix_xs_ros_control.dir/src/xs_hardware_interface.cpp.o[0m
+[1.011s] [ 44%] [32mBuilding CXX object gmock/CMakeFiles/gmock_main.dir/src/gmock_main.cc.o[0m
+[1.011s] [ 44%] [32mBuilding CXX object gmock/CMakeFiles/gmock.dir/src/gmock-all.cc.o[0m
+[1.011s] [ 44%] [32mBuilding CXX object gmock/CMakeFiles/gmock.dir/opt/ros/humble/src/gtest_vendor/src/gtest-all.cc.o[0m
+[2.081s] [ 55%] [32m[1mLinking CXX static library libgmock_main.a[0m
+[2.123s] [ 55%] Built target gmock_main
+[4.780s] [ 66%] [32m[1mLinking CXX static library libgmock.a[0m
+[4.869s] [ 66%] Built target gmock
+[4.898s] [ 77%] [32mBuilding CXX object CMakeFiles/test_load_xs_hardware_interface.dir/test/test_load_xs_hardware_interface.cpp.o[0m
+[8.805s] [ 88%] [32m[1mLinking CXX executable test_load_xs_hardware_interface[0m
+[9.117s] [ 88%] Built target test_load_xs_hardware_interface
+[13.036s] [100%] [32m[1mLinking CXX shared library libinterbotix_xs_ros_control.so[0m
+[13.741s] [100%] Built target interbotix_xs_ros_control
+[13.753s] Invoked command in '/home/ubuntu/ros2_ws/build/interbotix_xs_ros_control' returned '0': AMENT_PREFIX_PATH=/home/ubuntu/ros2_ws/install/interbotix_xs_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/ubuntu/ros2_ws/install/interbotix_xs_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/ubuntu/ros2_ws/install/interbotix_xs_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/ubuntu/ros2_ws/install/interbotix_xs_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/ubuntu/ros2_ws/build/interbotix_xs_ros_control -- -j12 -l12
+[13.754s] Invoking command in '/home/ubuntu/ros2_ws/build/interbotix_xs_ros_control': AMENT_PREFIX_PATH=/home/ubuntu/ros2_ws/install/interbotix_xs_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/ubuntu/ros2_ws/install/interbotix_xs_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/ubuntu/ros2_ws/install/interbotix_xs_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/ubuntu/ros2_ws/install/interbotix_xs_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/ubuntu/ros2_ws/build/interbotix_xs_ros_control
+[13.763s] -- Install configuration: ""
+[13.764s] -- Execute custom install script
+[13.764s] -- Symlinking: /home/ubuntu/ros2_ws/install/interbotix_xs_ros_control/share/interbotix_xs_ros_control//interbotix_xs_ros_control.xml
+[13.774s] -- Symlinking: /home/ubuntu/ros2_ws/install/interbotix_xs_ros_control/include/interbotix_xs_ros_control/xs_hardware_interface.hpp
+[13.783s] -- Symlinking: /home/ubuntu/ros2_ws/install/interbotix_xs_ros_control/share/interbotix_xs_ros_control/environment/library_path.sh
+[13.791s] -- Symlinking: /home/ubuntu/ros2_ws/install/interbotix_xs_ros_control/share/interbotix_xs_ros_control/environment/library_path.dsv
+[13.799s] -- Symlinking: /home/ubuntu/ros2_ws/install/interbotix_xs_ros_control/share/ament_index/resource_index/package_run_dependencies/interbotix_xs_ros_control
+[13.808s] -- Symlinking: /home/ubuntu/ros2_ws/install/interbotix_xs_ros_control/share/ament_index/resource_index/parent_prefix_path/interbotix_xs_ros_control
+[13.818s] -- Symlinking: /home/ubuntu/ros2_ws/install/interbotix_xs_ros_control/share/interbotix_xs_ros_control/environment/ament_prefix_path.sh
+[13.827s] -- Symlinking: /home/ubuntu/ros2_ws/install/interbotix_xs_ros_control/share/interbotix_xs_ros_control/environment/ament_prefix_path.dsv
+[13.837s] -- Symlinking: /home/ubuntu/ros2_ws/install/interbotix_xs_ros_control/share/interbotix_xs_ros_control/environment/path.sh
+[13.847s] -- Symlinking: /home/ubuntu/ros2_ws/install/interbotix_xs_ros_control/share/interbotix_xs_ros_control/environment/path.dsv
+[13.856s] -- Symlinking: /home/ubuntu/ros2_ws/install/interbotix_xs_ros_control/share/interbotix_xs_ros_control/local_setup.bash
+[13.864s] -- Symlinking: /home/ubuntu/ros2_ws/install/interbotix_xs_ros_control/share/interbotix_xs_ros_control/local_setup.sh
+[13.872s] -- Symlinking: /home/ubuntu/ros2_ws/install/interbotix_xs_ros_control/share/interbotix_xs_ros_control/local_setup.zsh
+[13.881s] -- Symlinking: /home/ubuntu/ros2_ws/install/interbotix_xs_ros_control/share/interbotix_xs_ros_control/local_setup.dsv
+[13.889s] -- Symlinking: /home/ubuntu/ros2_ws/install/interbotix_xs_ros_control/share/interbotix_xs_ros_control/package.dsv
+[13.898s] -- Symlinking: /home/ubuntu/ros2_ws/install/interbotix_xs_ros_control/share/ament_index/resource_index/packages/interbotix_xs_ros_control
+[13.907s] -- Symlinking: /home/ubuntu/ros2_ws/install/interbotix_xs_ros_control/share/ament_index/resource_index/hardware_interface__pluginlib__plugin/interbotix_xs_ros_control
+[13.915s] -- Symlinking: /home/ubuntu/ros2_ws/install/interbotix_xs_ros_control/share/interbotix_xs_ros_control/cmake/ament_cmake_export_include_directories-extras.cmake
+[13.923s] -- Symlinking: /home/ubuntu/ros2_ws/install/interbotix_xs_ros_control/share/interbotix_xs_ros_control/cmake/ament_cmake_export_libraries-extras.cmake
+[13.931s] -- Symlinking: /home/ubuntu/ros2_ws/install/interbotix_xs_ros_control/share/interbotix_xs_ros_control/cmake/ament_cmake_export_targets-extras.cmake
+[13.938s] -- Symlinking: /home/ubuntu/ros2_ws/install/interbotix_xs_ros_control/share/interbotix_xs_ros_control/cmake/ament_cmake_export_dependencies-extras.cmake
+[13.948s] -- Symlinking: /home/ubuntu/ros2_ws/install/interbotix_xs_ros_control/share/interbotix_xs_ros_control/cmake/interbotix_xs_ros_controlConfig.cmake
+[13.958s] -- Symlinking: /home/ubuntu/ros2_ws/install/interbotix_xs_ros_control/share/interbotix_xs_ros_control/cmake/interbotix_xs_ros_controlConfig-version.cmake
+[13.967s] -- Symlinking: /home/ubuntu/ros2_ws/install/interbotix_xs_ros_control/share/interbotix_xs_ros_control/package.xml
+[13.976s] -- Installing: /home/ubuntu/ros2_ws/install/interbotix_xs_ros_control/lib/libinterbotix_xs_ros_control.so
+[13.983s] -- Set runtime path of "/home/ubuntu/ros2_ws/install/interbotix_xs_ros_control/lib/libinterbotix_xs_ros_control.so" to ""
+[13.983s] -- Installing: /home/ubuntu/ros2_ws/install/interbotix_xs_ros_control/share/interbotix_xs_ros_control/cmake/export_interbotix_xs_ros_controlExport.cmake
+[13.983s] -- Installing: /home/ubuntu/ros2_ws/install/interbotix_xs_ros_control/share/interbotix_xs_ros_control/cmake/export_interbotix_xs_ros_controlExport-noconfig.cmake
+[13.986s] Invoked command in '/home/ubuntu/ros2_ws/build/interbotix_xs_ros_control' returned '0': AMENT_PREFIX_PATH=/home/ubuntu/ros2_ws/install/interbotix_xs_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/ubuntu/ros2_ws/install/interbotix_xs_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/ubuntu/ros2_ws/install/interbotix_xs_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/ubuntu/ros2_ws/install/interbotix_xs_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/ubuntu/ros2_ws/build/interbotix_xs_ros_control

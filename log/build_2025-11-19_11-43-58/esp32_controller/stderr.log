@@ -1,0 +1,5 @@
+  File "/home/ubuntu/ros2_ws/install/esp32_controller/lib/python3.10/site-packages/esp32_controller/arm_esp32_coordinator.py", line 76
+    self.get_logger().
+                      ^
+SyntaxError: invalid syntax
+

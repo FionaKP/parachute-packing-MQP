@@ -1,0 +1,83 @@
+[0.161s] Invoking command in '/home/ubuntu/ros2_ws/build/interbotix_tf_tools': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/ubuntu/ros2_ws/src/interbotix_ros_toolboxes/interbotix_common_toolbox/interbotix_tf_tools -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/ubuntu/ros2_ws/install/interbotix_tf_tools
+[0.208s] -- The C compiler identification is GNU 11.4.0
+[0.260s] -- The CXX compiler identification is GNU 11.4.0
+[0.268s] -- Detecting C compiler ABI info
+[0.329s] -- Detecting C compiler ABI info - done
+[0.335s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.335s] -- Detecting C compile features
+[0.335s] -- Detecting C compile features - done
+[0.338s] -- Detecting CXX compiler ABI info
+[0.418s] -- Detecting CXX compiler ABI info - done
+[0.427s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.427s] -- Detecting CXX compile features
+[0.427s] -- Detecting CXX compile features - done
+[0.430s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.579s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[0.646s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.671s] -- Found geometry_msgs: 4.9.0 (/opt/ros/humble/share/geometry_msgs/cmake)
+[0.709s] -- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.714s] -- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.720s] -- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.728s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.739s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.767s] -- Found rclcpp: 16.0.15 (/opt/ros/humble/share/rclcpp/cmake)
+[0.790s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[0.792s] -- Found rmw_fastrtps_cpp: 6.2.9 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[0.857s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  
+[0.882s] -- Found FastRTPS: /opt/ros/humble/include  
+[0.915s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.920s] -- Looking for pthread.h
+[0.977s] -- Looking for pthread.h - found
+[0.977s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[1.040s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[1.041s] -- Found Threads: TRUE  
+[1.068s] -- Found rclcpp_components: 16.0.15 (/opt/ros/humble/share/rclcpp_components/cmake)
+[1.085s] -- Found tf2_msgs: 0.25.16 (/opt/ros/humble/share/tf2_msgs/cmake)
+[1.116s] -- Found tf2_ros: 0.25.16 (/opt/ros/humble/share/tf2_ros/cmake)
+[1.138s] -- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[1.205s] -- Added test 'copyright' to check source files copyright and LICENSE
+[1.206s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[1.206s] -- Configured cppcheck include dirs: /home/ubuntu/ros2_ws/src/interbotix_ros_toolboxes/interbotix_common_toolbox/interbotix_tf_tools/include
+[1.206s] -- Configured cppcheck exclude dirs and/or files: 
+[1.207s] -- Added test 'cpplint' to check C / C++ code against the Google style
+[1.207s] -- Configured cpplint exclude dirs and/or files: 
+[1.207s] -- Added test 'flake8' to check Python code syntax and style conventions
+[1.208s] -- Added test 'lint_cmake' to check CMake code style
+[1.208s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[1.208s] -- Added test 'uncrustify' to check C / C++ code style
+[1.208s] -- Configured uncrustify additional arguments: 
+[1.209s] -- Added test 'xmllint' to check XML markup files
+[1.209s] -- Configuring done
+[1.217s] -- Generating done
+[1.219s] -- Build files have been written to: /home/ubuntu/ros2_ws/build/interbotix_tf_tools
+[1.226s] Invoked command in '/home/ubuntu/ros2_ws/build/interbotix_tf_tools' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/ubuntu/ros2_ws/src/interbotix_ros_toolboxes/interbotix_common_toolbox/interbotix_tf_tools -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/ubuntu/ros2_ws/install/interbotix_tf_tools
+[1.228s] Invoking command in '/home/ubuntu/ros2_ws/build/interbotix_tf_tools': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/ubuntu/ros2_ws/build/interbotix_tf_tools -- -j12 -l12
+[1.271s] [ 50%] [32mBuilding CXX object CMakeFiles/tf_rebroadcaster.dir/src/tf_rebroadcaster.cpp.o[0m
+[10.048s] [100%] [32m[1mLinking CXX shared library libtf_rebroadcaster.so[0m
+[10.348s] [100%] Built target tf_rebroadcaster
+[10.358s] Invoked command in '/home/ubuntu/ros2_ws/build/interbotix_tf_tools' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/ubuntu/ros2_ws/build/interbotix_tf_tools -- -j12 -l12
+[10.359s] Invoking command in '/home/ubuntu/ros2_ws/build/interbotix_tf_tools': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/ubuntu/ros2_ws/build/interbotix_tf_tools
+[10.365s] -- Install configuration: ""
+[10.365s] -- Execute custom install script
+[10.365s] -- Symlinking: /home/ubuntu/ros2_ws/install/interbotix_tf_tools/lib/libtf_rebroadcaster.so
+[10.373s] -- Symlinking: /home/ubuntu/ros2_ws/install/interbotix_tf_tools/lib/interbotix_tf_tools/static_trans_pub.py
+[10.379s] -- Symlinking: /home/ubuntu/ros2_ws/install/interbotix_tf_tools/share/interbotix_tf_tools//config/tf_rebroadcaster.yaml
+[10.386s] -- Symlinking: /home/ubuntu/ros2_ws/install/interbotix_tf_tools/share/interbotix_tf_tools//launch/static_transform_pub.launch.py
+[10.391s] -- Symlinking: /home/ubuntu/ros2_ws/install/interbotix_tf_tools/share/interbotix_tf_tools//launch/tf_rebroadcaster.launch.py
+[10.398s] -- Symlinking: /home/ubuntu/ros2_ws/install/interbotix_tf_tools/share/ament_index/resource_index/package_run_dependencies/interbotix_tf_tools
+[10.404s] -- Symlinking: /home/ubuntu/ros2_ws/install/interbotix_tf_tools/share/ament_index/resource_index/parent_prefix_path/interbotix_tf_tools
+[10.411s] -- Symlinking: /home/ubuntu/ros2_ws/install/interbotix_tf_tools/share/interbotix_tf_tools/environment/ament_prefix_path.sh
+[10.416s] -- Symlinking: /home/ubuntu/ros2_ws/install/interbotix_tf_tools/share/interbotix_tf_tools/environment/ament_prefix_path.dsv
+[10.423s] -- Symlinking: /home/ubuntu/ros2_ws/install/interbotix_tf_tools/share/interbotix_tf_tools/environment/path.sh
+[10.430s] -- Symlinking: /home/ubuntu/ros2_ws/install/interbotix_tf_tools/share/interbotix_tf_tools/environment/path.dsv
+[10.437s] -- Symlinking: /home/ubuntu/ros2_ws/install/interbotix_tf_tools/share/interbotix_tf_tools/local_setup.bash
+[10.445s] -- Symlinking: /home/ubuntu/ros2_ws/install/interbotix_tf_tools/share/interbotix_tf_tools/local_setup.sh
+[10.451s] -- Symlinking: /home/ubuntu/ros2_ws/install/interbotix_tf_tools/share/interbotix_tf_tools/local_setup.zsh
+[10.459s] -- Symlinking: /home/ubuntu/ros2_ws/install/interbotix_tf_tools/share/interbotix_tf_tools/local_setup.dsv
+[10.467s] -- Symlinking: /home/ubuntu/ros2_ws/install/interbotix_tf_tools/share/interbotix_tf_tools/package.dsv
+[10.473s] -- Symlinking: /home/ubuntu/ros2_ws/install/interbotix_tf_tools/share/ament_index/resource_index/packages/interbotix_tf_tools
+[10.481s] -- Symlinking: /home/ubuntu/ros2_ws/install/interbotix_tf_tools/share/ament_index/resource_index/rclcpp_components/interbotix_tf_tools
+[10.487s] -- Symlinking: /home/ubuntu/ros2_ws/install/interbotix_tf_tools/share/interbotix_tf_tools/cmake/interbotix_tf_toolsConfig.cmake
+[10.494s] -- Symlinking: /home/ubuntu/ros2_ws/install/interbotix_tf_tools/share/interbotix_tf_tools/cmake/interbotix_tf_toolsConfig-version.cmake
+[10.499s] -- Symlinking: /home/ubuntu/ros2_ws/install/interbotix_tf_tools/share/interbotix_tf_tools/package.xml
+[10.509s] Invoked command in '/home/ubuntu/ros2_ws/build/interbotix_tf_tools' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/ubuntu/ros2_ws/build/interbotix_tf_tools

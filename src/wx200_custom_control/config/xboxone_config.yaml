@@ -1,0 +1,31 @@
+# Xbox One Controller Configuration for WidowX-200
+# Tested button/axis numbers from actual hardware
+
+controller_name: "xboxone"
+
+buttons:
+  GRIPPER_GRASP: 0          # A button - Close gripper
+  GRIPPER_RELEASE: 1        # B button - Open gripper
+  GRIPPER_PWM_DEC: 3        # X button - Decrease gripper pressure
+  GRIPPER_PWM_INC: 4        # Y button - Increase gripper pressure
+  POSE_TOGGLE: 6            # LB - Toggle Home/Sleep pose
+  EE_Y_DEC: 7               # RB - Move end-effector -Y direction
+  SLEEP_POSE: 8             # SELECT/Back - Move to Sleep pose
+  HOME_POSE: 9              # START/Menu - Move to Home pose
+  TORQUE_ENABLE: 10         # Xbox Guide - Toggle torque (hold 3s to disable)
+  FLIP_EE_X: 11             # L3 - Invert left stick X axis
+  FLIP_EE_ROLL: 12          # R3 - Invert right stick X axis
+
+axes:
+  EE_X: 0                   # Left stick X - End-effector horizontal
+  EE_Z: 1                   # Left stick Y - End-effector vertical
+  WAIST_CW_AXIS: 2          # Right stick X - Waist clockwise (swapped)
+  EE_PITCH: 3               # Right stick Y - End-effector pitch
+  EE_ROLL: 4                # RT trigger - End-effector roll CCW
+  WAIST_CCW_AXIS: 5         # LT trigger - Waist counter-clockwise
+  SPEED_TYPE: 6             # D-pad X - Coarse/fine control mode
+  SPEED: 7                  # D-pad Y - Increase/decrease speed
+
+# Sensitivity settings
+trigger_threshold: 0.5      # Triggers must exceed 50% to activate
+joystick_deadzone: 0.75     # Joystick threshold

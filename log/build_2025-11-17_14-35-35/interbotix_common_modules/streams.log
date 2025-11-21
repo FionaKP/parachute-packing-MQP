@@ -1,0 +1,23 @@
+[0.412s] Invoking command in '/home/ubuntu/ros2_ws/build/interbotix_common_modules': PYTHONPATH=/home/ubuntu/ros2_ws/build/interbotix_common_modules/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ubuntu/ros2_ws/install/interbotix_common_modules/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/ubuntu/ros2_ws/build/interbotix_common_modules/build --no-deps symlink_data
+[0.584s] running develop
+[0.678s] running egg_info
+[0.678s] creating interbotix_common_modules.egg-info
+[0.678s] writing interbotix_common_modules.egg-info/PKG-INFO
+[0.678s] writing dependency_links to interbotix_common_modules.egg-info/dependency_links.txt
+[0.678s] writing entry points to interbotix_common_modules.egg-info/entry_points.txt
+[0.678s] writing requirements to interbotix_common_modules.egg-info/requires.txt
+[0.678s] writing top-level names to interbotix_common_modules.egg-info/top_level.txt
+[0.678s] writing manifest file 'interbotix_common_modules.egg-info/SOURCES.txt'
+[0.679s] reading manifest file 'interbotix_common_modules.egg-info/SOURCES.txt'
+[0.680s] writing manifest file 'interbotix_common_modules.egg-info/SOURCES.txt'
+[0.681s] running build_ext
+[0.681s] Creating /home/ubuntu/ros2_ws/install/interbotix_common_modules/lib/python3.10/site-packages/interbotix-common-modules.egg-link (link to .)
+[0.681s] 
+[0.681s] Installed /home/ubuntu/ros2_ws/build/interbotix_common_modules
+[0.682s] running symlink_data
+[0.682s] creating /home/ubuntu/ros2_ws/install/interbotix_common_modules/share/ament_index
+[0.682s] creating /home/ubuntu/ros2_ws/install/interbotix_common_modules/share/ament_index/resource_index
+[0.682s] creating /home/ubuntu/ros2_ws/install/interbotix_common_modules/share/ament_index/resource_index/packages
+[0.682s] symbolically linking /home/ubuntu/ros2_ws/build/interbotix_common_modules/resource/interbotix_common_modules -> /home/ubuntu/ros2_ws/install/interbotix_common_modules/share/ament_index/resource_index/packages
+[0.682s] symbolically linking /home/ubuntu/ros2_ws/build/interbotix_common_modules/package.xml -> /home/ubuntu/ros2_ws/install/interbotix_common_modules/share/interbotix_common_modules
+[0.704s] Invoked command in '/home/ubuntu/ros2_ws/build/interbotix_common_modules' returned '0': PYTHONPATH=/home/ubuntu/ros2_ws/build/interbotix_common_modules/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ubuntu/ros2_ws/install/interbotix_common_modules/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/ubuntu/ros2_ws/build/interbotix_common_modules/build --no-deps symlink_data

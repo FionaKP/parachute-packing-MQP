@@ -1,0 +1,39 @@
+running egg_info
+creating ../../build/wx200_xboxone_teleop/wx200_xboxone_teleop.egg-info
+writing ../../build/wx200_xboxone_teleop/wx200_xboxone_teleop.egg-info/PKG-INFO
+writing dependency_links to ../../build/wx200_xboxone_teleop/wx200_xboxone_teleop.egg-info/dependency_links.txt
+writing entry points to ../../build/wx200_xboxone_teleop/wx200_xboxone_teleop.egg-info/entry_points.txt
+writing requirements to ../../build/wx200_xboxone_teleop/wx200_xboxone_teleop.egg-info/requires.txt
+writing top-level names to ../../build/wx200_xboxone_teleop/wx200_xboxone_teleop.egg-info/top_level.txt
+writing manifest file '../../build/wx200_xboxone_teleop/wx200_xboxone_teleop.egg-info/SOURCES.txt'
+reading manifest file '../../build/wx200_xboxone_teleop/wx200_xboxone_teleop.egg-info/SOURCES.txt'
+writing manifest file '../../build/wx200_xboxone_teleop/wx200_xboxone_teleop.egg-info/SOURCES.txt'
+running build
+running build_py
+creating /home/ubuntu/ros2_ws/build/wx200_xboxone_teleop/build
+creating /home/ubuntu/ros2_ws/build/wx200_xboxone_teleop/build/lib
+creating /home/ubuntu/ros2_ws/build/wx200_xboxone_teleop/build/lib/wx200_xboxone_teleop
+copying wx200_xboxone_teleop/__init__.py -> /home/ubuntu/ros2_ws/build/wx200_xboxone_teleop/build/lib/wx200_xboxone_teleop
+copying wx200_xboxone_teleop/teleop_node.py -> /home/ubuntu/ros2_ws/build/wx200_xboxone_teleop/build/lib/wx200_xboxone_teleop
+running install
+running install_lib
+creating /home/ubuntu/ros2_ws/install/wx200_xboxone_teleop/lib/python3.10/site-packages/wx200_xboxone_teleop
+copying /home/ubuntu/ros2_ws/build/wx200_xboxone_teleop/build/lib/wx200_xboxone_teleop/__init__.py -> /home/ubuntu/ros2_ws/install/wx200_xboxone_teleop/lib/python3.10/site-packages/wx200_xboxone_teleop
+copying /home/ubuntu/ros2_ws/build/wx200_xboxone_teleop/build/lib/wx200_xboxone_teleop/teleop_node.py -> /home/ubuntu/ros2_ws/install/wx200_xboxone_teleop/lib/python3.10/site-packages/wx200_xboxone_teleop
+byte-compiling /home/ubuntu/ros2_ws/install/wx200_xboxone_teleop/lib/python3.10/site-packages/wx200_xboxone_teleop/__init__.py to __init__.cpython-310.pyc
+byte-compiling /home/ubuntu/ros2_ws/install/wx200_xboxone_teleop/lib/python3.10/site-packages/wx200_xboxone_teleop/teleop_node.py to teleop_node.cpython-310.pyc
+running install_data
+creating /home/ubuntu/ros2_ws/install/wx200_xboxone_teleop/share/ament_index
+creating /home/ubuntu/ros2_ws/install/wx200_xboxone_teleop/share/ament_index/resource_index
+creating /home/ubuntu/ros2_ws/install/wx200_xboxone_teleop/share/ament_index/resource_index/packages
+copying resource/wx200_xboxone_teleop -> /home/ubuntu/ros2_ws/install/wx200_xboxone_teleop/share/ament_index/resource_index/packages
+copying package.xml -> /home/ubuntu/ros2_ws/install/wx200_xboxone_teleop/share/wx200_xboxone_teleop
+creating /home/ubuntu/ros2_ws/install/wx200_xboxone_teleop/share/wx200_xboxone_teleop/launch
+copying launch/xboxone_teleop.launch.py -> /home/ubuntu/ros2_ws/install/wx200_xboxone_teleop/share/wx200_xboxone_teleop/launch
+creating /home/ubuntu/ros2_ws/install/wx200_xboxone_teleop/share/wx200_xboxone_teleop/config
+copying config/xboxone_config.yaml -> /home/ubuntu/ros2_ws/install/wx200_xboxone_teleop/share/wx200_xboxone_teleop/config
+running install_egg_info
+Copying ../../build/wx200_xboxone_teleop/wx200_xboxone_teleop.egg-info to /home/ubuntu/ros2_ws/install/wx200_xboxone_teleop/lib/python3.10/site-packages/wx200_xboxone_teleop-0.1.0-py3.10.egg-info
+running install_scripts
+Installing teleop_node script to /home/ubuntu/ros2_ws/install/wx200_xboxone_teleop/lib/wx200_xboxone_teleop
+writing list of installed files to '/home/ubuntu/ros2_ws/build/wx200_xboxone_teleop/install.log'

@@ -1,0 +1,4 @@
+[console_scripts]
+arm_esp32_coordinator = esp32_controller.arm_esp32_coordinator:main
+esp32_node = esp32_controller.esp32_node:main
+

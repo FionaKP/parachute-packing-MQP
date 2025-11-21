@@ -1,0 +1,12 @@
+Metadata-Version: 2.1
+Name: arm-topic-controller
+Version: 0.1.0
+Summary: ROS 2 node to control robot arm via topic commands
+Home-page: UNKNOWN
+Maintainer: Fiona
+Maintainer-email: your_email@wpi.edu
+License: MIT
+Platform: UNKNOWN
+
+UNKNOWN
+

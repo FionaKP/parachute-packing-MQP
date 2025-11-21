@@ -1,0 +1,19 @@
+{
+  "package_name": "interbotix_xs_msgs",
+  "non_idl_tuples": [
+    "/home/ubuntu/ros2_ws/src/interbotix_ros_core/interbotix_ros_xseries/interbotix_xs_msgs:msg/ArmJoy.msg",
+    "/home/ubuntu/ros2_ws/src/interbotix_ros_core/interbotix_ros_xseries/interbotix_xs_msgs:msg/HexJoy.msg",
+    "/home/ubuntu/ros2_ws/src/interbotix_ros_core/interbotix_ros_xseries/interbotix_xs_msgs:msg/JointGroupCommand.msg",
+    "/home/ubuntu/ros2_ws/src/interbotix_ros_core/interbotix_ros_xseries/interbotix_xs_msgs:msg/JointSingleCommand.msg",
+    "/home/ubuntu/ros2_ws/src/interbotix_ros_core/interbotix_ros_xseries/interbotix_xs_msgs:msg/JointTemps.msg",
+    "/home/ubuntu/ros2_ws/src/interbotix_ros_core/interbotix_ros_xseries/interbotix_xs_msgs:msg/JointTrajectoryCommand.msg",
+    "/home/ubuntu/ros2_ws/src/interbotix_ros_core/interbotix_ros_xseries/interbotix_xs_msgs:msg/LocobotJoy.msg",
+    "/home/ubuntu/ros2_ws/src/interbotix_ros_core/interbotix_ros_xseries/interbotix_xs_msgs:msg/TurretJoy.msg",
+    "/home/ubuntu/ros2_ws/src/interbotix_ros_core/interbotix_ros_xseries/interbotix_xs_msgs:srv/MotorGains.srv",
+    "/home/ubuntu/ros2_ws/src/interbotix_ros_core/interbotix_ros_xseries/interbotix_xs_msgs:srv/OperatingModes.srv",
+    "/home/ubuntu/ros2_ws/src/interbotix_ros_core/interbotix_ros_xseries/interbotix_xs_msgs:srv/Reboot.srv",
+    "/home/ubuntu/ros2_ws/src/interbotix_ros_core/interbotix_ros_xseries/interbotix_xs_msgs:srv/RegisterValues.srv",
+    "/home/ubuntu/ros2_ws/src/interbotix_ros_core/interbotix_ros_xseries/interbotix_xs_msgs:srv/RobotInfo.srv",
+    "/home/ubuntu/ros2_ws/src/interbotix_ros_core/interbotix_ros_xseries/interbotix_xs_msgs:srv/TorqueEnable.srv"
+  ]
+}
